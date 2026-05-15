@@ -1,0 +1,52 @@
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 12px;
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  height: 100%;
+  overflow-y: auto;
+}
+
+.ctrl-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ctrl-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 6px 0;
+}
+
+/* Connection dot */
+.ctrl-section:first-child {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 4px;
+}
+.conn-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.conn-dot.on  { background: var(--green); box-shadow: 0 0 6px var(--green); }
+.conn-dot.off { background: var(--red); }
+.conn-label   { font-size: 12px; font-weight: 600; }
+
+.btn-save {
+  background: var(--blue);
+  color: #fff;
+  margin-top: 2px;
+}
+.btn-save:not(:disabled):hover { opacity: 0.85; }
+
+.save-status {
+  font-size: 11px;
+  color: var(--green);
+  word-break: break-all;
+}

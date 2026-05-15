@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://unpkg.com/streamlit-component-lib@2.0.0/dist/streamlit-component-lib.js"></script>
+  <style>
+    body { margin: 0; padding: 4px; font-family: sans-serif; background: transparent; }
+    select {
+      width: 100%; padding: 6px 8px; border-radius: 4px;
+      background: #1e1e2e; color: #fafafa;
+      border: 1px solid #555; font-size: 13px; cursor: pointer;
+    }
+    select:focus { outline: none; border-color: #4C9BE8; }
+    .msg { color: #aaa; font-size: 12px; padding: 4px 0; }
+  </style>
+</head>
+<body>
+  <select id="sel" onchange="send()">
+    <option value="">Detecting cameras…</option>
+  </select>
+  <div class="msg" id="msg"></div>
+
+  <script>
+    const sel = document.getElementById('sel');
+    const msg = document.getElementById('msg');
+    let hasLoaded = false;
+    let selectedDeviceId = '';
+
+    async function loadCameras() {
+      try {
+        // Request permission so labels are available; stop immediately after.
+        const stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: false });
+        stream.getTracks().forEach(t => t.stop());
+      } catch (e) {
+        msg.textContent = 'Camera permission required.';
+      }
+
+      const devices = await navigator.mediaDevices.enumerateDevices();
+      const cams = devices.filter(d => d.kind === 'videoinput');
+
+      sel.innerHTML = '';
+      const defaultOpt = document.createElement('option');
+      defaultOpt.value = '';
+      defaultOpt.textContent = 'Browser default camera';
+      sel.appendChild(defaultOpt);
+
+      if (cams.length === 0) {
+        msg.textContent = 'No video input devices detected.';
+        send();
+        return;
+      }
+
+      cams.forEach((d, i) => {
+        const opt = document.createElement('option');
+        opt.value = d.deviceId;
+        const label = d.label || `Camera ${i + 1}`;
+        const suffix = d.deviceId ? ` (${d.deviceId.slice(0, 8)})` : '';
+        opt.textContent = `${label}${suffix}`;
+        sel.appendChild(opt);
+      });
+
+      sel.value = selectedDeviceId;
+      if (sel.value !== selectedDeviceId) {
+        selectedDeviceId = '';
+        sel.value = '';
+      }
+      msg.textContent = `${cams.length} camera(s) found`;
+      send();
+      Streamlit.setFrameHeight(document.body.scrollHeight);
+    }
+
+    function send() {
+      const opt = sel.options[sel.selectedIndex];
+      if (opt) {
+        selectedDeviceId = opt.value;
+        Streamlit.setComponentValue({ deviceId: opt.value, label: opt.textContent });
+      }
+    }
+
+    Streamlit.events.addEventListener(Streamlit.RENDER_EVENT, () => {
+      Streamlit.setFrameHeight(70);
+      if (!hasLoaded) {
+        hasLoaded = true;
+        loadCameras();
+      }
+    });
+    navigator.mediaDevices?.addEventListener?.('devicechange', loadCameras);
+    Streamlit.ready();
+  </script>
+</body>
+</html>

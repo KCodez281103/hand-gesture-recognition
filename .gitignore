@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Model checkpoints (large binary files — retrain to regenerate)
+outputs/models/*.pt
+outputs/models/*.pt.bak
+
+# Raw training data (not portable — paths are Windows-specific)
+Master_dataset/
+data/
+data set/
+
+# Webcam live capture images (personal data)
+outputs/live_capture/
+
+# Generated/debug outputs
+outputs/crop_debug*/
+outputs/cropped_images/
+
+# Test screenshots
+Imagetestfinal/
+
+# Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Misc
+.env
+*.log
+.DS_Store

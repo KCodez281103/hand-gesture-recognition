@@ -1,0 +1,92 @@
+{
+  "model": "resnet18",
+  "capture_dir": "outputs/live_capture",
+  "known_total": 12,
+  "known_accuracy": 0.0,
+  "unknown_total": 0,
+  "unknown_confident_rate": null,
+  "per_class_acc": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "Fist": 0.0,
+    "Thumb Up": 0.0,
+    "Thumb down": 0.0
+  },
+  "predictions": [
+    {
+      "path": "outputs/live_capture/1/20260514_234457_874985.jpg",
+      "true_label": "1",
+      "pred_label": "5",
+      "confidence": 0.564259
+    },
+    {
+      "path": "outputs/live_capture/1/20260514_234510_060117.jpg",
+      "true_label": "1",
+      "pred_label": "5",
+      "confidence": 0.917386
+    },
+    {
+      "path": "outputs/live_capture/1/20260514_234520_216151.jpg",
+      "true_label": "1",
+      "pred_label": "5",
+      "confidence": 0.542525
+    },
+    {
+      "path": "outputs/live_capture/1/20260514_234537_315352.jpg",
+      "true_label": "1",
+      "pred_label": "5",
+      "confidence": 0.437871
+    },
+    {
+      "path": "outputs/live_capture/1/20260515_000238_410930.jpg",
+      "true_label": "1",
+      "pred_label": "Thumb Up",
+      "confidence": 0.325234
+    },
+    {
+      "path": "outputs/live_capture/2/20260515_000233_273122.jpg",
+      "true_label": "2",
+      "pred_label": "5",
+      "confidence": 0.253314
+    },
+    {
+      "path": "outputs/live_capture/3/20260515_000228_445789.jpg",
+      "true_label": "3",
+      "pred_label": "4",
+      "confidence": 0.313583
+    },
+    {
+      "path": "outputs/live_capture/4/20260515_000224_384063.jpg",
+      "true_label": "4",
+      "pred_label": "Thumb Up",
+      "confidence": 0.23393
+    },
+    {
+      "path": "outputs/live_capture/5/20260515_000219_593708.jpg",
+      "true_label": "5",
+      "pred_label": "Thumb Up",
+      "confidence": 0.262082
+    },
+    {
+      "path": "outputs/live_capture/Fist/20260515_000246_255133.jpg",
+      "true_label": "Fist",
+      "pred_label": "5",
+      "confidence": 0.191264
+    },
+    {
+      "path": "outputs/live_capture/Thumb Up/20260515_000305_522118.jpg",
+      "true_label": "Thumb Up",
+      "pred_label": "2",
+      "confidence": 0.24443
+    },
+    {
+      "path": "outputs/live_capture/Thumb down/20260515_000258_033473.jpg",
+      "true_label": "Thumb down",
+      "pred_label": "2",
+      "confidence": 0.449612
+    }
+  ]
+}

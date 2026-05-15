@@ -1,0 +1,133 @@
+{
+  "model": "resnet18",
+  "split_counts": {
+    "test": 414,
+    "train": 1934,
+    "val": 414
+  },
+  "class_split_counts": {
+    "1": {
+      "test": 52,
+      "train": 244,
+      "val": 52
+    },
+    "2": {
+      "test": 48,
+      "train": 227,
+      "val": 49
+    },
+    "3": {
+      "test": 33,
+      "train": 151,
+      "val": 32
+    },
+    "4": {
+      "test": 51,
+      "train": 241,
+      "val": 52
+    },
+    "5": {
+      "test": 47,
+      "train": 222,
+      "val": 48
+    },
+    "Fist": {
+      "test": 17,
+      "train": 80,
+      "val": 17
+    },
+    "Love": {
+      "test": 14,
+      "train": 62,
+      "val": 13
+    },
+    "Ok": {
+      "test": 36,
+      "train": 172,
+      "val": 37
+    },
+    "Rock on": {
+      "test": 69,
+      "train": 319,
+      "val": 68
+    },
+    "Thumb Up": {
+      "test": 34,
+      "train": 156,
+      "val": 33
+    },
+    "Thumb down": {
+      "test": 13,
+      "train": 60,
+      "val": 13
+    }
+  },
+  "source_by_split": {
+    "train": {
+      "dataset-20260511T155559Z-3-001": 648,
+      "dataset-20260511T155559Z-3-002": 601,
+      "dataset-20260511T155559Z-3-003": 385,
+      "dataset-20260511T155559Z-3-004": 300
+    },
+    "val": {
+      "dataset-20260511T155559Z-3-001": 138,
+      "dataset-20260511T155559Z-3-002": 132,
+      "dataset-20260511T155559Z-3-003": 83,
+      "dataset-20260511T155559Z-3-004": 61
+    },
+    "test": {
+      "dataset-20260511T155559Z-3-001": 146,
+      "dataset-20260511T155559Z-3-002": 120,
+      "dataset-20260511T155559Z-3-003": 82,
+      "dataset-20260511T155559Z-3-004": 66
+    }
+  },
+  "sources_present_in_all_splits": [
+    "dataset-20260511T155559Z-3-001",
+    "dataset-20260511T155559Z-3-002",
+    "dataset-20260511T155559Z-3-003",
+    "dataset-20260511T155559Z-3-004"
+  ],
+  "dataset_image_summary": {
+    "sampled": 200,
+    "raw_orientation_counts": {
+      "landscape": 182,
+      "portrait": 18
+    },
+    "exif_corrected_orientation_counts": {
+      "portrait": 200
+    }
+  },
+  "live_capture_counts": {
+    "1": 4
+  },
+  "live_image_summary": {
+    "sampled": 4,
+    "raw_orientation_counts": {
+      "landscape": 4
+    },
+    "exif_corrected_orientation_counts": {
+      "landscape": 4
+    }
+  },
+  "checkpoint_has_class_names": false,
+  "checkpoint_class_names": null,
+  "dataset_class_names": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "Fist",
+    "Love",
+    "Ok",
+    "Rock on",
+    "Thumb Up",
+    "Thumb down"
+  ],
+  "findings": [
+    "The same source folders appear in train, val, and test, so the random image split is likely easier than real deployment.",
+    "The current checkpoint has no saved class-name metadata because it was trained before checkpoint metadata was added.",
+    "No negative/no-gesture examples are present for live validation or retraining."
+  ]
+}

@@ -1,0 +1,1281 @@
+[
+  {
+    "model": "alexnet",
+    "overall_acc": 0.693237,
+    "macro_acc": 0.73327,
+    "class_names": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "Fist",
+      "Love",
+      "Ok",
+      "Rock on",
+      "Thumb Up",
+      "Thumb down"
+    ],
+    "per_class_acc": {
+      "1": 0.461538,
+      "2": 0.520833,
+      "3": 0.272727,
+      "4": 0.529412,
+      "5": 0.808511,
+      "Fist": 1.0,
+      "Love": 1.0,
+      "Ok": 0.666667,
+      "Rock on": 0.942029,
+      "Thumb Up": 0.941176,
+      "Thumb down": 0.923077
+    },
+    "confusion_matrix": [
+      [
+        24,
+        4,
+        2,
+        2,
+        7,
+        0,
+        0,
+        7,
+        5,
+        0,
+        1
+      ],
+      [
+        0,
+        25,
+        2,
+        2,
+        6,
+        0,
+        0,
+        1,
+        8,
+        1,
+        3
+      ],
+      [
+        0,
+        0,
+        9,
+        1,
+        12,
+        0,
+        0,
+        0,
+        8,
+        1,
+        2
+      ],
+      [
+        2,
+        0,
+        0,
+        27,
+        10,
+        0,
+        0,
+        2,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        2,
+        38,
+        0,
+        0,
+        0,
+        1,
+        0,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24,
+        9,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        65,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        32,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ]
+    ],
+    "misclassified": [
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/4/IMG_6814.JPG",
+        "true_idx": 3,
+        "pred_idx": 4,
+        "true_label": "4",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-001/dataset/1/IMG_6630.JPG",
+        "true_idx": 0,
+        "pred_idx": 4,
+        "true_label": "1",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-001/dataset/1/IMG_3780(1).JPG",
+        "true_idx": 0,
+        "pred_idx": 8,
+        "true_label": "1",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/4/IMG_4106(1).JPG",
+        "true_idx": 3,
+        "pred_idx": 8,
+        "true_label": "4",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-001/dataset/2/IMG_6659.JPG",
+        "true_idx": 1,
+        "pred_idx": 4,
+        "true_label": "2",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-001/dataset/2/IMG_3906.JPG",
+        "true_idx": 1,
+        "pred_idx": 10,
+        "true_label": "2",
+        "pred_label": "Thumb down"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-001/dataset/2/IMG_3864.JPG",
+        "true_idx": 1,
+        "pred_idx": 8,
+        "true_label": "2",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/1/IMG_3816.JPG",
+        "true_idx": 0,
+        "pred_idx": 8,
+        "true_label": "1",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-004/dataset/Rock on/RockOn/IMG_4424 (2).JPG",
+        "true_idx": 8,
+        "pred_idx": 10,
+        "true_label": "Rock on",
+        "pred_label": "Thumb down"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-001/dataset/1/IMG_6620.JPG",
+        "true_idx": 0,
+        "pred_idx": 1,
+        "true_label": "1",
+        "pred_label": "2"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/4/IMG_6863.JPG",
+        "true_idx": 3,
+        "pred_idx": 4,
+        "true_label": "4",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/Ok/IMG_4519.JPG",
+        "true_idx": 7,
+        "pred_idx": 10,
+        "true_label": "Ok",
+        "pred_label": "Thumb down"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/Ok/IMG_4483.JPG",
+        "true_idx": 7,
+        "pred_idx": 8,
+        "true_label": "Ok",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/3/IMG_3948.JPG",
+        "true_idx": 2,
+        "pred_idx": 8,
+        "true_label": "3",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-001/dataset/1/IMG_6583.JPG",
+        "true_idx": 0,
+        "pred_idx": 4,
+        "true_label": "1",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/4/IMG_4083.JPG",
+        "true_idx": 3,
+        "pred_idx": 8,
+        "true_label": "4",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_3945.JPG",
+        "true_idx": 2,
+        "pred_idx": 8,
+        "true_label": "3",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-001/dataset/1/IMG_3785.JPG",
+        "true_idx": 0,
+        "pred_idx": 2,
+        "true_label": "1",
+        "pred_label": "3"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/Thumb Up/IMG_6959.JPG",
+        "true_idx": 9,
+        "pred_idx": 4,
+        "true_label": "Thumb Up",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/Ok/IMG_4458.JPG",
+        "true_idx": 7,
+        "pred_idx": 8,
+        "true_label": "Ok",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-004/dataset/1/IMG_6597.JPG",
+        "true_idx": 0,
+        "pred_idx": 4,
+        "true_label": "1",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-001/dataset/2/IMG_3868.JPG",
+        "true_idx": 1,
+        "pred_idx": 8,
+        "true_label": "2",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6776.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/4/IMG_4095.JPG",
+        "true_idx": 3,
+        "pred_idx": 8,
+        "true_label": "4",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/Ok/IMG_4452.JPG",
+        "true_idx": 7,
+        "pred_idx": 8,
+        "true_label": "Ok",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/3/IMG_3975.JPG",
+        "true_idx": 2,
+        "pred_idx": 8,
+        "true_label": "3",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-004/dataset/1/IMG_3764(2).JPG",
+        "true_idx": 0,
+        "pred_idx": 7,
+        "true_label": "1",
+        "pred_label": "Ok"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/4/IMG_4090(1).JPG",
+        "true_idx": 3,
+        "pred_idx": 8,
+        "true_label": "4",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/4/IMG_6824.JPG",
+        "true_idx": 3,
+        "pred_idx": 4,
+        "true_label": "4",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/4/IMG_4049(1).JPG",
+        "true_idx": 3,
+        "pred_idx": 0,
+        "true_label": "4",
+        "pred_label": "1"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/Ok/IMG_4470.JPG",
+        "true_idx": 7,
+        "pred_idx": 8,
+        "true_label": "Ok",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_3939.JPG",
+        "true_idx": 2,
+        "pred_idx": 10,
+        "true_label": "3",
+        "pred_label": "Thumb down"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-004/dataset/Rock on/RockOn/IMG_4363 (1).JPG",
+        "true_idx": 8,
+        "pred_idx": 10,
+        "true_label": "Rock on",
+        "pred_label": "Thumb down"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_4026.JPG",
+        "true_idx": 2,
+        "pred_idx": 8,
+        "true_label": "3",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/Ok/IMG_4457.JPG",
+        "true_idx": 7,
+        "pred_idx": 8,
+        "true_label": "Ok",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-004/dataset/Rock on/RockOn/IMG_4364 (2).JPG",
+        "true_idx": 8,
+        "pred_idx": 10,
+        "true_label": "Rock on",
+        "pred_label": "Thumb down"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-001/dataset/1/IMG_3771(1).JPG",
+        "true_idx": 0,
+        "pred_idx": 7,
+        "true_label": "1",
+        "pred_label": "Ok"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/1/IMG_3770.JPG",
+        "true_idx": 0,
+        "pred_idx": 7,
+        "true_label": "1",
+        "pred_label": "Ok"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/Ok/IMG_4456.JPG",
+        "true_idx": 7,
+        "pred_idx": 8,
+        "true_label": "Ok",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/2/IMG_3901.JPG",
+        "true_idx": 1,
+        "pred_idx": 10,
+        "true_label": "2",
+        "pred_label": "Thumb down"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-001/dataset/5/IMG_4179.JPG",
+        "true_idx": 4,
+        "pred_idx": 10,
+        "true_label": "5",
+        "pred_label": "Thumb down"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/1/IMG_3767(2).JPG",
+        "true_idx": 0,
+        "pred_idx": 7,
+        "true_label": "1",
+        "pred_label": "Ok"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-004/dataset/5/IMG_4195.JPG",
+        "true_idx": 4,
+        "pred_idx": 10,
+        "true_label": "5",
+        "pred_label": "Thumb down"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/4/IMG_2479.jpeg",
+        "true_idx": 3,
+        "pred_idx": 4,
+        "true_label": "4",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/Ok/IMG_4512.JPG",
+        "true_idx": 7,
+        "pred_idx": 10,
+        "true_label": "Ok",
+        "pred_label": "Thumb down"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-004/dataset/5/IMG_4228.JPG",
+        "true_idx": 4,
+        "pred_idx": 10,
+        "true_label": "5",
+        "pred_label": "Thumb down"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-004/dataset/2/IMG_3884.JPG",
+        "true_idx": 1,
+        "pred_idx": 8,
+        "true_label": "2",
+        "pred_label": "Rock on"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-001/dataset/1/IMG_6589.JPG",
+        "true_idx": 0,
+        "pred_idx": 4,
+        "true_label": "1",
+        "pred_label": "5"
+      }
+    ]
+  },
+  {
+    "model": "efficientnet_b0",
+    "overall_acc": 0.980676,
+    "macro_acc": 0.980801,
+    "class_names": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "Fist",
+      "Love",
+      "Ok",
+      "Rock on",
+      "Thumb Up",
+      "Thumb down"
+    ],
+    "per_class_acc": {
+      "1": 0.980769,
+      "2": 0.979167,
+      "3": 0.848485,
+      "4": 0.980392,
+      "5": 1.0,
+      "Fist": 1.0,
+      "Love": 1.0,
+      "Ok": 1.0,
+      "Rock on": 1.0,
+      "Thumb Up": 1.0,
+      "Thumb down": 1.0
+    },
+    "confusion_matrix": [
+      [
+        51,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        47,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        28,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        50,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        47,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        69,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        34,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13
+      ]
+    ],
+    "misclassified": [
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/1/IMG_3767(2).JPG",
+        "true_idx": 0,
+        "pred_idx": 1,
+        "true_label": "1",
+        "pred_label": "2"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/2/IMG_3917.JPG",
+        "true_idx": 1,
+        "pred_idx": 2,
+        "true_label": "2",
+        "pred_label": "3"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_2469.jpeg",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_4026.JPG",
+        "true_idx": 2,
+        "pred_idx": 1,
+        "true_label": "3",
+        "pred_label": "2"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6780.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6781.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/3/IMG_6762.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/4/IMG_6840.JPG",
+        "true_idx": 3,
+        "pred_idx": 9,
+        "true_label": "4",
+        "pred_label": "Thumb Up"
+      }
+    ]
+  },
+  {
+    "model": "resnet18",
+    "overall_acc": 0.983092,
+    "macro_acc": 0.981537,
+    "class_names": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "Fist",
+      "Love",
+      "Ok",
+      "Rock on",
+      "Thumb Up",
+      "Thumb down"
+    ],
+    "per_class_acc": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.818182,
+      "4": 1.0,
+      "5": 0.978723,
+      "Fist": 1.0,
+      "Love": 1.0,
+      "Ok": 1.0,
+      "Rock on": 1.0,
+      "Thumb Up": 1.0,
+      "Thumb down": 1.0
+    },
+    "confusion_matrix": [
+      [
+        52,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        48,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        27,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        51,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        46,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        69,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        34,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13
+      ]
+    ],
+    "misclassified": [
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6776.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6777.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6779.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6780.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6781.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6783.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/5/IMG_2576.jpeg",
+        "true_idx": 4,
+        "pred_idx": 3,
+        "true_label": "5",
+        "pred_label": "4"
+      }
+    ]
+  },
+  {
+    "model": "mobilenet_v3_small",
+    "overall_acc": 0.956522,
+    "macro_acc": 0.9581,
+    "class_names": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "Fist",
+      "Love",
+      "Ok",
+      "Rock on",
+      "Thumb Up",
+      "Thumb down"
+    ],
+    "per_class_acc": {
+      "1": 0.903846,
+      "2": 0.979167,
+      "3": 0.69697,
+      "4": 0.980392,
+      "5": 0.978723,
+      "Fist": 1.0,
+      "Love": 1.0,
+      "Ok": 1.0,
+      "Rock on": 1.0,
+      "Thumb Up": 1.0,
+      "Thumb down": 1.0
+    },
+    "confusion_matrix": [
+      [
+        47,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        47,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        23,
+        1,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        50,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        46,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        69,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        34,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13
+      ]
+    ],
+    "misclassified": [
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-001/dataset/1/IMG_6620.JPG",
+        "true_idx": 0,
+        "pred_idx": 1,
+        "true_label": "1",
+        "pred_label": "2"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-001/dataset/1/IMG_6622.JPG",
+        "true_idx": 0,
+        "pred_idx": 1,
+        "true_label": "1",
+        "pred_label": "2"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-001/dataset/1/IMG_6630.JPG",
+        "true_idx": 0,
+        "pred_idx": 2,
+        "true_label": "1",
+        "pred_label": "3"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/1/IMG_6625(1).JPG",
+        "true_idx": 0,
+        "pred_idx": 1,
+        "true_label": "1",
+        "pred_label": "2"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-004/dataset/1/IMG_6597.JPG",
+        "true_idx": 0,
+        "pred_idx": 2,
+        "true_label": "1",
+        "pred_label": "3"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/2/IMG_3917.JPG",
+        "true_idx": 1,
+        "pred_idx": 2,
+        "true_label": "2",
+        "pred_label": "3"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_2466.jpeg",
+        "true_idx": 2,
+        "pred_idx": 1,
+        "true_label": "3",
+        "pred_label": "2"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_2467.jpeg",
+        "true_idx": 2,
+        "pred_idx": 1,
+        "true_label": "3",
+        "pred_label": "2"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_4026.JPG",
+        "true_idx": 2,
+        "pred_idx": 1,
+        "true_label": "3",
+        "pred_label": "2"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6747.JPG",
+        "true_idx": 2,
+        "pred_idx": 3,
+        "true_label": "3",
+        "pred_label": "4"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6776.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6777.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6779.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6780.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6781.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-002/dataset/3/IMG_6783.JPG",
+        "true_idx": 2,
+        "pred_idx": 4,
+        "true_label": "3",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-004/dataset/4/IMG_2509.jpeg",
+        "true_idx": 3,
+        "pred_idx": 4,
+        "true_label": "4",
+        "pred_label": "5"
+      },
+      {
+        "path": "/mnt/c/Users/Emman/Downloads/Master_dataset/dataset-20260511T155559Z-3-003/dataset/5/IMG_2576.jpeg",
+        "true_idx": 4,
+        "pred_idx": 3,
+        "true_label": "5",
+        "pred_label": "4"
+      }
+    ]
+  }
+]
